@@ -37,16 +37,35 @@ void arithmetic_sum() {
     (void)total;
 }
 
+void vector_reverse() {
+    std::vector<int> values;
+    values.push_back(1);
+    values.push_back(2);
+    values.push_back(3);
+    std::vector<int> rev;
+    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
+    (void)rev;
+}
+
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
 extern "C" int verdant_marble();
-extern "C" void eager_willow();
-extern "C" void verdant_willow();
+extern "C" void placid_cove();
+extern "C" void prime_meadow();
 
 int main() {
     is_prime();
     midpoint_value();
     text_contains();
     arithmetic_sum();
-    eager_willow();
-    verdant_willow();
+    vector_reverse();
+    binomial_small();
+    placid_cove();
+    prime_meadow();
     return verdant_marble();
 }
