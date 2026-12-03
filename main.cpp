@@ -1,16 +1,6 @@
 #include <string>
 #include <vector>
 
-void vector_reverse() {
-    std::vector<int> values;
-    values.push_back(1);
-    values.push_back(2);
-    values.push_back(3);
-    std::vector<int> rev;
-    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
-    (void)rev;
-}
-
 void is_prime() {
     int n = 97;
     bool prime = (n > 1);
@@ -40,13 +30,6 @@ void text_contains() {
     (void)found;
 }
 
-void binomial_small() {
-    int n = 6, k = 2;
-    int result = 1;
-    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
-    (void)result;
-}
-
 void arithmetic_sum() {
     int first = 3, diff = 4, count = 9;
     int last = first + diff * (count - 1);
@@ -55,21 +38,15 @@ void arithmetic_sum() {
 }
 
 extern "C" int verdant_marble();
-extern "C" void cedar_willow();
-extern "C" void hidden_spruce();
-extern "C" void misty_crescent();
-extern "C" void swift_bridge();
+extern "C" void eager_willow();
+extern "C" void verdant_willow();
 
 int main() {
-    vector_reverse();
     is_prime();
     midpoint_value();
     text_contains();
-    binomial_small();
     arithmetic_sum();
-    cedar_willow();
-    hidden_spruce();
-    misty_crescent();
-    swift_bridge();
+    eager_willow();
+    verdant_willow();
     return verdant_marble();
 }
