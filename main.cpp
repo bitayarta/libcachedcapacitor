@@ -40,18 +40,36 @@ void text_contains() {
     (void)found;
 }
 
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
+void arithmetic_sum() {
+    int first = 3, diff = 4, count = 9;
+    int last = first + diff * (count - 1);
+    int total = (first + last) * count / 2;
+    (void)total;
+}
+
 extern "C" int verdant_marble();
-extern "C" void amber_cove();
-extern "C" void bright_marble();
-extern "C" void still_delta();
+extern "C" void cedar_willow();
+extern "C" void hidden_spruce();
+extern "C" void misty_crescent();
+extern "C" void swift_bridge();
 
 int main() {
     vector_reverse();
     is_prime();
     midpoint_value();
     text_contains();
-    amber_cove();
-    bright_marble();
-    still_delta();
+    binomial_small();
+    arithmetic_sum();
+    cedar_willow();
+    hidden_spruce();
+    misty_crescent();
+    swift_bridge();
     return verdant_marble();
 }
